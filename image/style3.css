@@ -1,0 +1,549 @@
+@media screen and (max-width:722px){
+  
+}  
+
+.container{
+    width: 1320px;
+    background-color: #F4F4F4;
+
+}
+
+
+.body{
+  position: relative; 
+}
+.navbar-nav{
+    gap: 60px;
+}
+a{
+    font:1px ;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+span{
+font-size:50px;
+color: red;
+font-weight: bolder;
+
+}
+.btn {
+    position: absolute;
+height:36px;
+width: 150px;
+top: 350px;
+}
+.mix{
+    display: flex;
+    gap: 20px;
+    
+}
+.row{
+    display: flex;
+    align-items: center;
+
+}
+
+.row{
+position:absolute ;
+top: 100px;
+left:300px;
+
+}
+.heading h1{
+font-weight: bold;
+
+}
+.row2 {
+    position: absolute;
+    display: flex;
+    top:600px;
+    left:300px;
+    background-color: #F4F4F4;
+    height: 200px;
+    width: 900px;
+   
+    justify-content: space-around;
+    align-items: center;
+    gap:30px;
+    font-weight: 700;
+    font-size: 30px;
+    border-radius: 30px;
+}
+.moyna{
+     position: absolute;
+     height: 70px;
+     width: 775px;
+    
+    top: 1000px;
+    left:400px;
+    
+}
+.moyna h1{
+position: absolute;
+    left:100px;
+    bottom:70px;
+    font-size: 45px;
+   
+    
+}
+.container-4 p{
+      height: 40px;
+      width: 300px;
+    position: absolute;
+
+}
+.price{
+    position: absolute;
+    height: 200px;
+    width: 200px;
+    left:10px;
+}
+
+.row3{
+position: absolute;
+top:1200px;
+display: flex;
+margin-left: 0;
+gap:400px;
+left:200px;
+height: 300px;
+width: 700px;
+
+
+  ;
+}
+.work-content{
+position: absolute;
+height: 350px;
+margin: auto;
+box-shadow:10px 10px 8px rgb(136,136,136);
+
+}
+.work-content h3{
+    font-weight: bold;
+}
+
+.work-content p{
+    position: absolute;
+    width: 200px;
+    height: 400px;
+    left:5px;
+}
+.mobile{
+    position: relative;
+    position: absolute;
+    top: 1500px;
+}
+.baton img{
+left:50%;
+top:50%;
+transform: translate(-50%, -50%);
+position: absolute;
+
+}
+.baton {
+    left:50%;
+    top:50%;
+    height: 100px;
+    width: 100px;
+    border-radius:50% ;
+    background-color: rgb(241, 164, 164);
+    transform: translate(-50%, -50%);
+    position: absolute;
+    
+    }
+.baton::before{
+    left:50%;
+    top:50%;
+    height: 150px;
+    width: 150px;
+    border-radius:50% ;
+    background-color: rgba(182, 17, 17, 0.3);
+    transform: translate(-50%, -50%);
+    position: absolute;
+    content:"" ;
+    opacity: 0;
+    transition: 1s; 
+       
+}
+.baton:hover::before{
+    opacity: 1;
+}
+.pump{
+position: absolute;
+top:2200px;
+left:450px;
+margin: auto;
+}
+.pump h1{
+
+    font-weight: bold;
+
+    left:200px;
+    bottom: 100px;
+}
+.pump p{
+    position: absolute;
+width: 751px;
+height: 78px;
+left:3px;
+}
+.row4{
+position: absolute;
+top:2500px;
+display: flex;
+left :200px;
+text-align: center;
+}
+.work-content2{
+box-shadow:10px 10px 8px white;
+padding: 80px;
+background-color: #F4F4F4;
+
+}
+.work-content2 prince {
+    position: absolute;
+  height: 808px;
+  width:200px;
+  left:200px;  
+}
+.pump2{
+position: absolute;
+top:3200px;
+left:100px;
+}
+.pump2 h1{
+    font-weight: bold;
+    bottom: 100px;
+    position: absolute;
+    left:600px;
+    width:600px ;
+    font-size: 50px;
+}
+.pump2 p{
+position: absolute;
+width: 751px;
+height: 78px;
+left:500px;
+bottom:15px
+}
+
+
+.work-content3{
+position: relative;
+position: absolute;
+background-color: #F4F4F4;
+box-shadow:10px 10px 8px rgb(192, 177, 177);
+height: 400px;
+width: 350px;
+top:3170px;
+left:100px;
+border-radius: 10px;
+
+
+}
+.work-content4{
+    position: relative;
+    position: absolute;
+   background-color:white;
+   box-shadow:10px 10px 8px rgb(192, 177, 177);
+    height: 400px;
+    width: 350px;
+    top:3200px;
+    left:600px;
+    border-radius: 10px;
+
+    }
+    .work-content5{
+        position: relative;
+        position: absolute;
+       
+       box-shadow:10px 10px 8px rgb(192, 177, 177);
+        height: 400px;
+        width: 350px;
+        top:3200px;
+        left:1000px;
+        padding:20px;
+        border-radius: 10px;
+
+        }
+    .row5{
+     left: 100px;
+     gap:100px;
+     position: relative;
+     position: absolute;
+     }
+     .FIRST{
+        position: absolute;
+        background-color: pink;
+        height: 48px;
+        width: 214px;
+        border: 10x ;
+        
+      left:10px;
+      top:10px;
+      border-radius: 10px;
+      font-weight: bold;
+
+     }
+     .second{
+        position: absolute;
+        background-color: pink;
+        height: 48px;
+        width: 214px;
+        border: 10x ;
+        font-weight: bold;
+      left:50px;
+      top:10px;
+      border-radius: 10px;
+
+     }
+
+     .third{
+    position: absolute;
+        background-color: pink;
+        height: 48px;
+        width: 214px;
+        border: 10x ;
+        font-weight: bold;
+      left:50px;
+      top:10px;
+      border-radius: 10px;
+     }
+     h4{
+     position: absolute;
+     top:100px;
+     left:50px;
+     font: 1em sans-serif;;
+     }
+     .list{
+    position: absolute;
+    top:150px;
+    left:30px;
+    }
+    .purchase{
+        position: absolute;
+        background-color:pink;
+        height: 48px;
+        width: 214px;
+        border: 10x ;
+        border-color: red;
+      left:40px;
+      top: 180px;
+      border-radius: 10px;
+    
+    }
+    .purchase2{
+        position: absolute;
+        background-color: red;
+        height: 48px;
+        width: 214px;
+        border: 10x ;
+        border-color: red;
+      left:40px;
+      top: 180px;
+      border-radius: 10px;
+    }
+    .red{
+        color: red;
+        font-weight: bold;
+    }
+    .one li {list-style: none;}
+    .customer{
+    position: absolute;
+    top:3600px
+
+    }
+    .customer h1{
+        position: absolute;
+       height: 10px;
+       width:500px;
+       left:300px;
+       font-size: 50px;
+       font-weight: bold;
+    }
+    .customer p{
+        position: absolute;
+        height: 78px;
+        width: 751px;
+        top:100px;
+        left:200px;
+
+    }
+    .petarson{
+        top:4000px;
+        position: absolute;
+        left:200px;
+        
+    }
+    .petarson p{
+        position: absolute;
+      height: 182px; 
+      width: 233px;
+      box-shadow:10px 10px 8px rgb(192, 177, 177);
+      border-radius: 10px;
+      left:10px;
+    }
+    .kian {
+        top:4000px;
+        position: absolute;
+        left:700px;   
+    }
+    .kian p{
+    position: absolute;
+     height: 182px;
+     width: 233px;
+    top:100px;
+    left: 0px;
+    box-shadow:10px 10px 8px rgb(192, 177, 177);
+     border-radius: 10px; 
+    }
+    .Emmett{
+        top:4000px;
+        position: absolute;
+        left:1100px;  
+
+    }
+    .Emmett p{
+        position: absolute;
+         height: 182px;
+         width: 233px;
+        top:100px;
+        left: 0px;
+        box-shadow:10px 10px 8px rgb(192, 177, 177);
+        border-radius: 10px;  
+        }
+        .customer2{
+        position: absolute;
+         top:4200px;
+        display: flex;
+
+        }
+       
+        .customer2 h1{
+         height: 54px;
+        width: 645px;
+        position: absolute;
+        left: 400px;
+        top:20px;
+        font-weight: bold;
+        }
+        .customer2 p{
+        position: absolute;
+         top:100px;
+        left:300px;
+        width:751px;
+        height:78px;
+        }
+        .pumpinsta{
+         position: absolute;
+         top:4500px;
+         left:300px;
+        }
+        .pumpinsta p{
+            position: absolute;
+            height: 78px;
+            width: 366px;
+        }
+        .our-policy{
+            position: absolute;
+            top:4500px;
+            left:800px;
+           }
+           .our-policy h6{
+            font-weight: bold;
+           } 
+
+        ul li{
+            list-style: none;
+        }
+        .sign-up{
+         position: absolute;
+         top:4500px;
+         left:1200px;
+        }
+        .sign-up h6{
+            font-weight: bold;
+        }
+        .sign-up p{
+         height: 52px;
+         width: 316px;
+
+        }
+        #basic-addon2{
+         background-color: red;
+         height: 56px;
+         width: 112px;
+         border-radius: 10px;
+        }
+        .combine{
+
+            position: absolute;
+            top:150px;
+            left:0px;
+            display: flex;
+        }
+       .mobile2 {
+        position: absolute;
+        left:500px;
+       }
+       p {
+        height: 30px;
+        position: absolute;
+        margin-top: 0;
+        margin-bottom: 1rem;
+        right: 500px;
+        display: flex
+    ;
+    }
+     .hello{
+        height: 10px;
+        position: absolute;
+        margin-top: 0;
+        margin-bottom: 1rem;
+        left:5px;
+        display: flex;
+        width: 500px;
+    
+    }
+    .heading{
+      position: absolute;  
+      left:10px!important;
+    }
+    .sign-up p {
+        position: absolute;
+        height: 52px;
+        width: 316px;
+     
+     bottom: -50px;
+     left:-910px;
+    }
+    .navbar-toggler:focus {
+        text-decoration: none;
+        box-shadow:none;
+    }
+    .navbar-nav {
+        /* color: blue; */
+        text-align: center;
+        gap: 60px;
+    }
+    
+    
+    .btn {
+        position: absolute;
+        height: 56px;
+        width: 200px;
+        top: 400px;
+    }
+    .btn-danger {
+        --bs-btn-bg: #e1051a;
+    }
+    .heading {
+        position: absolute;
+        left: 150px !important;
+    }
+    .offcanvas-backdrop.show {
+        opacity: 0;
+    }
+    .mobile2 img{
+        height: 100%;
+    }
